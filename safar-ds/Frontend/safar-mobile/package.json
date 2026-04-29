@@ -1,0 +1,47 @@
+{
+  "name": "safar-mobile",
+  "version": "1.0.0",
+  "description": "React Native mobile app for Safar AI API integration",
+  "main": "index.js",
+  "scripts": {
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "start": "react-native start",
+    "test": "jest",
+    "lint": "eslint src/",
+    "dev": "react-native start",
+    "reset": "react-native start --reset-cache"
+  },
+  "dependencies": {
+    "@react-navigation/bottom-tabs": "^6.5.11",
+    "@react-navigation/native": "^6.1.11",
+    "@react-navigation/stack": "^6.3.20",
+    "axios": "^1.6.5",
+    "dotenv": "^16.3.1",
+    "expo": "^55.0.17",
+    "react": "18.2.0",
+    "react-native": "0.74.0",
+    "react-native-gesture-handler": "^2.14.1",
+    "react-native-safe-area-context": "^4.7.4",
+    "react-native-screens": "^3.29.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.23.6",
+    "@babel/preset-env": "^7.23.6",
+    "@babel/preset-react": "^7.23.3",
+    "@babel/preset-typescript": "^7.23.3",
+    "@testing-library/react-native": "^12.4.2",
+    "@types/jest": "^29.5.11",
+    "@types/react-native": "^0.73.0",
+    "@typescript-eslint/eslint-plugin": "^6.16.0",
+    "@typescript-eslint/parser": "^6.16.0",
+    "babel-jest": "^29.7.0",
+    "eslint": "^8.56.0",
+    "jest": "^29.7.0",
+    "react-test-renderer": "18.2.0",
+    "typescript": "^5.3.3"
+  },
+  "jest": {
+    "preset": "react-native"
+  }
+}
